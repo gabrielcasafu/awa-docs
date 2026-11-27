@@ -1,0 +1,53 @@
+---
+title: "Medios de pago, descuentos y cuotas"
+sidebarTitle: "Medios de pago"
+description: "Descuento por pagar en efectivo, recargo por cuotas y planes de tarjeta."
+icon: "credit-card"
+---
+
+En **Sistema → Parámetros → Medios de pago** configurás con qué te pueden pagar y si cada medio tiene **descuento o recargo**. Por ejemplo: efectivo con 10% de descuento, o tarjeta en 3 cuotas con 15% de recargo.
+
+<Info>
+  El porcentaje de cada medio se aplica **solo sobre la parte de la venta que se paga con ese medio**. Si el cliente paga una parte en efectivo y el resto con tarjeta, cada parte lleva su propio descuento o recargo.
+</Info>
+
+## Crear o editar un medio de pago
+
+<Steps>
+  <Step title="Abrí la pestaña Medios de pago">
+    Vas a ver la lista con cada medio, su **Desc./rec.**, la cantidad de **Planes** y si está activo.
+  </Step>
+  <Step title="Tocá Nuevo medio (o Editar en uno existente)">
+    Completá el **Nombre** y el **Desc. / rec. %**. Usá un número negativo para descuento (por ejemplo **-10**) y positivo para recargo.
+  </Step>
+  <Step title="Agregá planes de cuotas (opcional)">
+    Para tarjetas de crédito, tocá **Agregar plan** y cargá las **Cuotas** y su **Desc./rec. %**. Por ejemplo: 1 pago 0%, 3 cuotas 15%, 6 cuotas 30%.
+
+    Si el medio tiene planes, en la venta se elige el plan y se usa el porcentaje del plan.
+  </Step>
+  <Step title="Guardá">
+    El medio queda disponible en la venta, el presupuesto y la factura mostrador.
+  </Step>
+</Steps>
+
+<Warning>
+  - **Efectivo** no se puede desactivar porque lo usa la caja.
+  - **Vale** no lleva porcentaje ni planes.
+  - Un plan ya guardado no se borra: se desactiva.
+</Warning>
+
+## Cómo se ve en la venta
+
+Ejemplo: una venta de **$30.000**. El cliente paga **$10.000 de la venta en efectivo** (−10%) y el resto con **crédito en 3 cuotas** (+15%).
+
+| Medio | Parte de la venta | Ajuste | A cobrar |
+|---|---|---|---|
+| Efectivo | $10.000 | −$1.000 | $9.000 |
+| Crédito 3 cuotas | $20.000 | +$3.000 | $23.000 |
+| **Total** | **$30.000** | | **$32.000** |
+
+El último medio se completa solo con lo que falta. En el resumen aparece la línea **Desc./rec. por pago** y el **Total a cobrar**.
+
+<Note>
+  En una venta en **cuenta corriente** no se aplican porcentajes: el total es el de los productos.
+</Note>

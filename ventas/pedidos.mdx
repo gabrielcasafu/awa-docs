@@ -1,0 +1,45 @@
+---
+title: "Pedidos online"
+sidebarTitle: "Pedidos"
+description: "Los pedidos de Tienda Nube y Mercado Libre, adentro de AWA."
+icon: "shopping-bag"
+---
+
+En **Ventas → Pedidos** aparecen los pedidos que entran de tus tiendas online. Para que lleguen, primero conectá la tienda en **Integraciones**.
+
+<Frame caption="Ventas → Pedidos">
+  <img src="/imagenes/pedidos.png" alt="Listado de pedidos online con origen, cliente, estado, pago y total" />
+</Frame>
+
+## El listado
+
+Cada pedido muestra **Fecha**, **Nro Pedido**, **Origen** (Tiendanube o Mercado Libre), **Cliente**, **Estado**, **Pago** y **Total**. Podés buscar por cliente o número de pedido.
+
+El estado del **Pago** puede ser: Pagado, Pendiente, Autorizado, Devuelto, Anulado, Cancelado o Abandonado.
+
+## Ver un pedido
+
+Tocá el pedido para ver los datos del cliente, los **artículos**, el pago, el **Stock** y el **envío** con su costo.
+
+<Warning>
+  Un artículo que dice **Sin vincular: no mueve stock** no está asociado a ningún producto de AWA. Vinculalo desde Integraciones para que descuente stock.
+</Warning>
+
+## Procesar un pedido
+
+<Steps>
+  <Step title="Confirmar o cancelar">
+    - **Confirmar**: el pedido pasa a CONFIRMADO para prepararlo y facturarlo.
+    - **Cancelar**: pasa a CANCELADO. Es irreversible.
+  </Step>
+  <Step title="Editar (si hace falta)">
+    Podés corregir los datos del cliente (nombre, documento, condición IVA, contacto, domicilio), el pago, el envío y agregar **Notas internas**.
+  </Step>
+  <Step title="Facturar">
+    Hacé la factura desde AWA y asociala con **Facturar pedido (vincular comprobante)**. El pedido muestra **Facturado** con el comprobante.
+  </Step>
+</Steps>
+
+<Tip>
+  En la pantalla Principal, **Pedidos de Tienda Nube sin facturar** te muestra los pagados que todavía no facturaste.
+</Tip>

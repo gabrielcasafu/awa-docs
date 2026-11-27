@@ -1,0 +1,61 @@
+---
+title: "Factura mostrador"
+description: "La forma más rápida de vender: escaneás, cobrás y sale la factura con CAE."
+icon: "scan-barcode"
+---
+
+**Ventas → Factura Mostrador** es la pantalla pensada para el mostrador: una sola pantalla, con lector de código de barras y atajos de teclado. Sale la factura electrónica con CAE de ARCA.
+
+<Frame caption="Ventas → Factura Mostrador">
+  <img src="/imagenes/mostrador.png" alt="Pantalla Factura mostrador con el buscador de productos, el cliente y la forma de pago" />
+</Frame>
+
+<Tip>
+  Usala para el día a día con consumidor final. Si necesitás cargar todos los datos de un cliente (por ejemplo una factura A) o vender en cuenta corriente, usá [Nuevo comprobante](/ventas/nuevo-comprobante).
+</Tip>
+
+## Paso a paso
+
+<Steps>
+  <Step title="Cargá los productos">
+    Escaneá el código con el lector, o escribí parte del nombre en **Escaneá el código o escribí para buscar un producto…**.
+
+    Con las flechas **↑ ↓** elegís en la lista y con **Enter** lo agregás. La lista muestra el stock de cada producto.
+
+    Si el producto tiene variantes (talle, color…), elegís la variante.
+  </Step>
+  <Step title="Ajustá cantidades si hace falta">
+    En cada renglón usá **Uno más** / **Uno menos**, o tocá **Quitar** para sacarlo.
+
+    Si hay una **promoción** vigente, se aplica sola y abajo ves **Ahorraste en promociones**.
+  </Step>
+  <Step title="Elegí el cliente (opcional)">
+    Por defecto la venta es a **consumidor final**. Si querés, elegí un cliente en **Cliente**.
+
+    AWA elige solo el tipo de factura (A, B o C) según tu situación ante ARCA y la del cliente.
+  </Step>
+  <Step title="Elegí cómo paga">
+    - **Un solo pago**: elegí el medio. En efectivo, escribí con cuánto **Paga con** y AWA te muestra el **Vuelto**.
+    - **Dividir pago**: para cobrar una parte con un medio y otra con otro. Cada medio aplica su descuento o recargo solo sobre la parte que paga. Ver [Medios de pago](/primeros-pasos/medios-de-pago).
+  </Step>
+  <Step title="Cobrá">
+    Tocá **Cobrar $…** o apretá **F9**. AWA pide el CAE a ARCA y abre el comprobante para imprimir.
+  </Step>
+</Steps>
+
+## Atajos de teclado
+
+| Tecla | Qué hace |
+|---|---|
+| **F2** | Ir al buscador de productos |
+| **↑ ↓** | Elegir en la lista de resultados |
+| **Enter** | Agregar el producto elegido |
+| **F9** | Cobrar |
+
+<Note>
+  Si te equivocaste y querés empezar de nuevo, usá **Vaciar**: AWA te pregunta **¿Vaciar la venta?** antes de borrar todo.
+</Note>
+
+## Después de cobrar
+
+Se abre el comprobante con su **CAE** y su **Vencimiento**. Desde ahí podés **Imprimir**, bajar el **PDF** o **Imprimir Ticket de Cambio** para que el cliente pueda cambiar la prenda después. Ver [Cambios](/ventas/cambios).

@@ -1,0 +1,68 @@
+---
+title: "Vales y gift cards"
+description: "Consultar vales de cambio, vender gift cards y usarlos como medio de pago."
+icon: "gift"
+---
+
+En **Ventas → Vales** están los **vales** que salen de los [cambios](/ventas/cambios) y las **gift cards** que vendés. Los dos se usan como medio de pago con el código.
+
+<Frame caption="Ventas → Vales">
+  <img src="/imagenes/vales.png" alt="Listado de vales con filtros por código, tipo y situación" />
+</Frame>
+
+| | Vale de cambio | Gift card |
+|---|---|---|
+| **De dónde sale** | De una devolución en Cambios | Se vende en esta pantalla |
+| **Se factura** | No | No al venderla: se factura cuando se usa |
+| **Vence** | Según Parámetros (por defecto 90 días) | Según Parámetros (por defecto 365 días) |
+
+## Consultar los vales
+
+El listado arranca en **Vigentes**. Podés ver Usados, Vencidos, Anulados o Todos, y buscar por **código, cliente o destinatario**.
+
+Tocá uno para ver el **Saldo**, el **Importe original**, cuándo **Vence**, la **Situación** y el historial: emisión, cada uso, cambios de vencimiento y anulación.
+
+## Vender una gift card
+
+<Note>
+  Vender gift cards requiere el módulo **Promociones y gift cards**.
+</Note>
+
+<Steps>
+  <Step title="Tocá Vender gift card">
+    Completá el **Importe**, **Para** (a quién se la regalan) y **Comprada por**.
+  </Step>
+  <Step title="Cobrala">
+    En **Cobro**, elegí el medio. Con **Agregar pago** podés cobrar con más de un medio; el último se completa solo.
+  </Step>
+  <Step title="Imprimí el ticket">
+    Sale el ticket **GIFT CARD** con el código de barras, para quién es y el vencimiento. La plata entra a la caja; no se emite factura.
+  </Step>
+</Steps>
+
+## Usar un vale o gift card en una venta
+
+<Steps>
+  <Step title="En el cobro, elegí el medio Vale">
+    Funciona en Nuevo comprobante, en Presupuestos y en el celular.
+  </Step>
+  <Step title="Escribí o escaneá el código">
+    AWA muestra el saldo y el vencimiento.
+  </Step>
+  <Step title="Tocá Usar $…">
+    Si no alcanza, agregá otro medio por la diferencia. Si sobra, al vale le queda saldo.
+  </Step>
+</Steps>
+
+<Info>
+  Lo que se paga con un vale **no vuelve a entrar a la caja**: ya entró cuando se vendió la gift card o se hizo la venta original.
+</Info>
+
+## Acciones del administrador
+
+Solo un **Administrador** ve estos botones en el detalle:
+
+- **Cambiar vencimiento**: también sirve para reactivar un vale vencido.
+- **Anular**: pide el motivo; el saldo se pierde. No se puede deshacer.
+- **Devolver plata** (solo gift cards): devuelve el saldo al cliente. Sale de la caja como egreso y la gift card queda sin saldo. Necesita la caja abierta.
+- **Imprimir vale**: reimprime el ticket con el saldo actual.

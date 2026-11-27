@@ -1,0 +1,88 @@
+---
+title: "Cambios y devoluciones"
+description: "Cambio de talle o color, devolución con nota de crédito y vale para el cliente."
+icon: "repeat"
+---
+
+En **Ventas → Cambios** resolvés cualquier cambio en un minuto: buscás la venta original y marcás qué devuelve y qué se lleva el cliente.
+
+<Frame caption="Ventas → Cambios">
+  <img src="/imagenes/cambios.png" alt="Pantalla Cambios con la búsqueda por ticket de cambio o por número" />
+</Frame>
+
+Hay dos casos:
+
+| Caso | Qué hace AWA |
+|---|---|
+| **Otro talle o color** del mismo producto y mismo precio | Solo mueve el stock. No genera comprobante. |
+| **Devuelve** un producto | Emite la **nota de crédito** y le da al cliente un **vale** por el importe, para usar cuando quiera. |
+
+## 1. Buscá la venta original
+
+<Tabs>
+  <Tab title="Con el ticket de cambio">
+    Escaneá el código de barras del **ticket de cambio** con el lector (o escribí el código que aparece debajo de las barras y apretá **Enter**). La venta se abre directamente.
+  </Tab>
+  <Tab title="Con el número">
+    Elegí el **Tipo** (Factura A, B, C o Presupuesto), completá **Pto. vta.** y **Número**, y tocá **Buscar**.
+  </Tab>
+</Tabs>
+
+Vas a ver cada producto vendido, lo que ya se devolvió y lo que pagó cada unidad (con la promo o bonificación de ese momento).
+
+<Note>
+  Si la venta es más vieja que los días de cambio configurados, AWA te avisa, pero te deja seguir.
+</Note>
+
+## 2a. Cambio de talle o color
+
+<Steps>
+  <Step title="Tocá Otro talle/color en el producto">
+    AWA te muestra solo las variantes del mismo producto, activas y con el mismo precio de hoy, con su stock.
+  </Step>
+  <Step title="Elegí la variante y tocá Registrar cambio">
+    Aparece **Cambio registrado: se actualizó el stock de los talles y colores cambiados**. No se emite comprobante.
+  </Step>
+</Steps>
+
+<Info>
+  Si no hay otro talle o color al mismo precio, AWA te avisa: **hacelo como devolución**.
+</Info>
+
+## 2b. Devolución con vale
+
+<Steps>
+  <Step title="Marcá Devuelve en el producto">
+    Elegí la cantidad. Abajo ves **Se acredita** con el importe que queda a favor del cliente.
+  </Step>
+  <Step title="Tocá Registrar cambio y confirmá">
+    AWA emite la **nota de crédito** (o la anulación, si era un presupuesto) y crea el **vale** con su código, saldo y vencimiento. Se abre el **ticket del vale** para imprimir y dárselo al cliente.
+  </Step>
+  <Step title="Si se lleva algo en ese momento">
+    Tocá **Se lleva algo: nueva venta con el vale**. Se abre Nuevo comprobante con el vale ya cargado como medio de pago. Cargá lo que se lleva:
+    - Si cuesta **más**, agregá otro medio (por ejemplo efectivo) por la diferencia.
+    - Si cuesta **menos**, al vale le queda saldo para otra vez.
+  </Step>
+</Steps>
+
+<Tip>
+  Si el cliente no se lleva nada ahora, usa el vale cuando quiera, hasta su vencimiento. Lo ves en [Vales y gift cards](/ventas/vales-y-gift-cards).
+</Tip>
+
+## Ventas en cuenta corriente
+
+Si la venta original fue en **cuenta corriente**, la nota de crédito **baja la deuda del cliente** y no se genera vale.
+
+## Preguntas frecuentes
+
+<AccordionGroup>
+  <Accordion title="¿Puedo devolver más de lo que se vendió?">
+    No. AWA lleva la cuenta de lo ya devuelto en cada renglón. Cuando no queda nada, dice **Devuelto completo**.
+  </Accordion>
+  <Accordion title="¿El cambio de talle deja la venta sin poder devolverse?">
+    No. Como el cliente todavía tiene la prenda, la puede devolver después. Los cambios anteriores aparecen en **Cambios anteriores de esta venta**.
+  </Accordion>
+  <Accordion title="¿Se devuelve plata?">
+    No: en una venta de contado, lo devuelto queda como vale a favor del cliente.
+  </Accordion>
+</AccordionGroup>

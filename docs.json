@@ -1,0 +1,75 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "AWA Software · Ayuda",
+  "colors": {
+    "primary": "#004f97",
+    "light": "#65c7c4",
+    "dark": "#003c74"
+  },
+  "logo": {
+    "light": "/logo/awa-claro.svg",
+    "dark": "/logo/awa-oscuro.svg",
+    "href": "https://awasoftware.com.ar"
+  },
+  "favicon": "/favicon.svg",
+  "appearance": {
+    "default": "light"
+  },
+  "icons": {
+    "library": "lucide"
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "awasoftware.com.ar",
+        "href": "https://awasoftware.com.ar"
+      }
+    ],
+    "primary": {
+      "type": "button",
+      "label": "Escribinos por WhatsApp",
+      "href": "https://api.whatsapp.com/send/?phone=5493464585163&text=Hola%2C%20tengo%20una%20consulta%20sobre%20AWA."
+    }
+  },
+  "navigation": {
+    "groups": [
+      {
+        "group": "Primeros pasos",
+        "pages": [
+          "index",
+          "primeros-pasos/ingresar",
+          "primeros-pasos/panel-principal",
+          "primeros-pasos/parametros",
+          "primeros-pasos/medios-de-pago",
+          "primeros-pasos/usuarios-y-roles"
+        ]
+      },
+      {
+        "group": "Ventas",
+        "pages": [
+          "ventas/factura-mostrador",
+          "ventas/nuevo-comprobante",
+          "ventas/comprobantes-emitidos",
+          "ventas/cambios",
+          "ventas/vales-y-gift-cards",
+          "ventas/clientes",
+          "ventas/cuentas-corrientes",
+          "ventas/recibos",
+          "ventas/pedidos"
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "socials": {
+      "instagram": "https://www.instagram.com/awa.software",
+      "website": "https://awasoftware.com.ar"
+    }
+  },
+  "seo": {
+    "metatags": {
+      "canonical": "https://docs.awasoftware.com.ar"
+    }
+  }
+}

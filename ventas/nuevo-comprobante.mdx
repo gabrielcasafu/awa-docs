@@ -1,0 +1,55 @@
+---
+title: "Nuevo comprobante"
+description: "Factura electrónica con todos los datos del cliente, de contado o en cuenta corriente."
+icon: "receipt"
+---
+
+**Ventas → Nuevo Comprobante** es la factura electrónica completa: elegís el cliente, el tipo de comprobante y la condición de venta (contado o cuenta corriente).
+
+<Frame caption="Ventas → Nuevo Comprobante">
+  <img src="/imagenes/nuevo-comprobante.png" alt="Pantalla Nuevo comprobante con datos del cliente, productos, medios de pago y resumen" />
+</Frame>
+
+## Paso a paso
+
+<Steps>
+  <Step title="Elegí el cliente">
+    En **Cliente**, escribí el código o tocá la lupa para buscarlo por código, nombre o documento. Se completan **Nombre/Razón Social**, **Tipo de documento**, **CUIT/DNI/CUIL** y **Condición IVA**.
+
+    Si el cliente no existe, primero cargalo en [Clientes](/ventas/clientes).
+  </Step>
+  <Step title="Revisá los datos del comprobante">
+    - **Tipo de comprobante**: factura A, B o C (también notas de crédito y débito).
+    - **Pto Vta** y **Número**: se completan solos.
+    - **Fecha Emisión**.
+    - **Condición**: **CONTADO** o **CUENTA CORRIENTE**.
+  </Step>
+  <Step title="Cargá los productos">
+    En **Productos**, escribí o escaneá el código. Con **Usar Lector** activado, cada código escaneado agrega el producto; si ya está, suma una unidad.
+
+    En cada renglón podés cambiar **Cantidad**, **Precio**, **Bonif. %** o **Descuento**.
+  </Step>
+  <Step title="Elegí los medios de pago">
+    En una venta de contado, elegí uno o varios medios. Cada medio aplica su descuento o recargo sobre su parte. Ver [Medios de pago](/primeros-pasos/medios-de-pago).
+
+    También podés pagar con un **Vale** o una **gift card**: elegí el medio **Vale**, escribí o escaneá el código y tocá **Usar $…**.
+  </Step>
+  <Step title="Registrá la venta">
+    Revisá el **Resumen** (subtotal, IVA, desc./rec. por pago y **Total a cobrar**) y tocá **Registrar Venta**.
+  </Step>
+</Steps>
+
+## ¡Comprobante generado!
+
+Se abre la confirmación con el **CAE** y su **Vencimiento**. Desde ahí:
+
+- **Imprimir** o bajar el **PDF**.
+- **Imprimir Ticket de Cambio**: un ticket sin precios, con la fecha límite de cambio y un código de barras para encontrar la venta rápido en [Cambios](/ventas/cambios).
+
+<Note>
+  **Cuenta corriente:** la venta queda como deuda del cliente en su [cuenta corriente](/ventas/cuentas-corrientes) y no se eligen medios de pago. El cobro se registra después con un [recibo](/ventas/recibos).
+</Note>
+
+## Desde el celular
+
+En el celular la pantalla se adapta: completás **Datos del Cliente**, **Tipo Comprobante** y **Condición**, agregás productos con **Agregar** (podés usar la cámara como lector) y tocás **REGISTRAR VENTA**.
