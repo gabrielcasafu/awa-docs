@@ -1,0 +1,50 @@
+---
+title: "Presupuestos"
+description: "Ventas sin comprobante en ARCA: descuentan stock y registran el cobro."
+icon: "file-text"
+---
+
+En AWA, un **presupuesto** es una venta **sin comprobante en ARCA**: descuenta el stock y registra el cobro igual que una factura, pero no pide CAE. Tiene numeración propia y su PDF para mandarle al cliente.
+
+<Frame caption="Presupuestos → Nuevo Presupuesto">
+  <img src="/imagenes/nuevo-presupuesto.png" alt="Pantalla Nuevo presupuesto con datos del cliente, productos y medios de pago" />
+</Frame>
+
+## Hacer un presupuesto
+
+<Steps>
+  <Step title="Abrí Presupuestos → Nuevo Presupuesto">
+    La pantalla es igual a la de [Nuevo comprobante](/ventas/nuevo-comprobante).
+  </Step>
+  <Step title="Elegí el cliente">
+    Escribí el código o tocá la lupa para buscarlo. Si no hace falta un cliente en particular, usá consumidor final.
+  </Step>
+  <Step title="Revisá los datos">
+    - **Tipo de Comprobante**: **PRESUPUESTO**.
+    - **Condición**: **CONTADO** o **CUENTA CORRIENTE**.
+  </Step>
+  <Step title="Cargá los productos">
+    Escribí o escaneá el código. Con **Usar Lector**, cada código escaneado agrega el producto o suma una unidad. Las [promociones](/precios/promociones) vigentes se aplican solas.
+  </Step>
+  <Step title="Elegí cómo paga y generá el presupuesto">
+    Elegí los medios de pago (cada uno con su descuento o recargo) y tocá **Generar Presupuesto**.
+  </Step>
+</Steps>
+
+Aparece **¡Presupuesto Generado!** con las opciones de **Imprimir**, bajar el **PDF** o **Imprimir Ticket de Cambio**.
+
+<Info>
+  Un presupuesto también se puede cambiar o devolver desde [Cambios](/ventas/cambios). En ese caso se genera una **anulación** (en lugar de una nota de crédito) y un vale para el cliente.
+</Info>
+
+## Presupuestos emitidos
+
+En **Presupuestos → Presupuestos Emitidos** ves todos los presupuestos y anulaciones. Podés buscar por cliente o filtrar por fecha, tipo, punto de venta y número, ver el detalle con los medios de pago y volver a imprimirlo.
+
+<Frame caption="Presupuestos → Presupuestos Emitidos">
+  <img src="/imagenes/presupuestos-emitidos.png" alt="Listado de presupuestos emitidos" />
+</Frame>
+
+<Tip>
+  Desde el celular el presupuesto funciona igual que la venta: completás los datos del cliente, agregás productos con la cámara como lector y tocás **GENERAR PRESUPUESTO**.
+</Tip>

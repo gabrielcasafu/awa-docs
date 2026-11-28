@@ -1,0 +1,46 @@
+---
+title: "Nueva compra"
+description: "Registrar la factura del proveedor: suma stock, actualiza costos y queda para el IVA compras."
+icon: "package-plus"
+---
+
+En **Compras → Nueva compra** cargás la factura o nota que te dio el proveedor, con sus productos y cómo la pagaste. Al registrarla:
+
+- **sube el stock** de los productos;
+- si lo tenés activado en [Parámetros](/primeros-pasos/parametros), **actualiza el costo** de cada producto;
+- queda en **Comprobantes recibidos** y en el **Libro IVA Compras**.
+
+<Frame caption="Compras → Nueva compra">
+  <img src="/imagenes/nueva-compra.png" alt="Pantalla de nuevo comprobante de compra" />
+</Frame>
+
+## Paso a paso
+
+<Steps>
+  <Step title="Elegí el proveedor">
+    Escribí el código o buscalo por nombre o CUIT. Se completan sus datos.
+  </Step>
+  <Step title="Datos del comprobante">
+    **Tipo Comprobante**, **Pto Vta**, **Numero** y **Fecha Emisión**, tal como figuran en la factura del proveedor. **Condición**: **CONTADO** o **CUENTA CORRIENTE**.
+  </Step>
+  <Step title="Cargá los productos">
+    Escribí el código o buscalo. Completá **Cantidad** y **Precio** (el costo), y si hay, **Bonif. %** o **Descuento**.
+  </Step>
+  <Step title="Percepciones (si la factura las trae)">
+    Completá **Percep. IVA**, **Percep. Gan.** y **Percep. IIBB** con su provincia.
+  </Step>
+  <Step title="Medios de pago">
+    En una compra de contado, tocá **Agregar pago** y cargá cada medio. En cuenta corriente no se eligen: la pagás después con una [orden de pago](/compras/ordenes-de-pago).
+  </Step>
+  <Step title="Registrá la compra">
+    Revisá el **Resumen** y tocá **Registrar compra**.
+  </Step>
+</Steps>
+
+## Comprobantes recibidos
+
+En **Compras → Comprobantes recibidos** están todas las compras registradas. Filtrá por fecha, tipo, número o proveedor, y tocá el ojo para ver el detalle.
+
+<Frame caption="Compras → Comprobantes recibidos">
+  <img src="/imagenes/comprobantes-recibidos.png" alt="Listado de comprobantes recibidos" />
+</Frame>

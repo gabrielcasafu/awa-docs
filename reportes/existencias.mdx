@@ -1,0 +1,44 @@
+---
+title: "Existencias y stock valorizado"
+sidebarTitle: "Existencias (stock valorizado)"
+description: "Cuánto stock tenés y cuánto vale tu mercadería, al costo y al precio de venta."
+icon: "boxes"
+---
+
+En **Reportes → Informe de Existencias** ves el stock de cada producto y **cuánto vale tu mercadería**: lo que se conoce como **stock valorizado**.
+
+<Frame caption="Reportes → Informe de Existencias">
+  <img src="/imagenes/existencias.png" alt="Informe de existencias por artículo y variante con valor costo y valor venta" />
+</Frame>
+
+## Paso a paso
+
+<Steps>
+  <Step title="Elegí qué ver">
+    Filtrá por **Artículo**, **Rubro** o **Marca**, o dejá todo para ver el local completo. Tildá **Solo bajo el mínimo** para ver lo que hay que reponer.
+  </Step>
+  <Step title="Elegí cómo agrupar">
+    En **Agrupar por**: **Artículo y variante** (el detalle), **Artículo**, **Rubro** o **Marca**.
+  </Step>
+  <Step title="Tocá Buscar">
+    Para cada fila ves **Stock**, **Mínimo**, **Precio costo**, **Precio venta**, **Valor costo** y **Valor venta**, con los totales abajo.
+  </Step>
+</Steps>
+
+## Cómo leer los totales
+
+| Total | Qué significa |
+|---|---|
+| **Valor costo** | Lo que tenés invertido en mercadería (stock × costo). Es **cuánto vale tu local hoy**. |
+| **Valor venta** | Lo que entraría si vendieras todo a precio de lista. |
+| **Diferencia** | La ganancia potencial de la mercadería que tenés. |
+
+<Warning>
+  Para que el número sea confiable:
+  - cargá el **costo en cada variante**: una variante sin costo suma $0;
+  - revisá los **stocks negativos** (por ejemplo, ventas sin haber cargado el stock): restan del total.
+</Warning>
+
+## Movimientos
+
+En la pestaña **Movimientos** del mismo informe ves los ingresos, egresos y ajustes de stock de un período, con la fecha, el artículo, la variante y las observaciones.

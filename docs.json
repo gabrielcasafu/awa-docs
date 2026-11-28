@@ -61,6 +61,72 @@
           "ventas/recibos",
           "ventas/pedidos"
         ]
+      },
+      {
+        "group": "Presupuestos",
+        "pages": [
+          "presupuestos/presupuestos"
+        ]
+      },
+      {
+        "group": "Inventario",
+        "pages": [
+          "inventario/productos-y-variantes",
+          "inventario/rubros-marcas-y-atributos",
+          "inventario/movimientos-de-stock"
+        ]
+      },
+      {
+        "group": "Precios",
+        "pages": [
+          "precios/actualizacion-de-precios",
+          "precios/promociones",
+          "precios/etiquetas"
+        ]
+      },
+      {
+        "group": "Compras",
+        "pages": [
+          "compras/proveedores",
+          "compras/nueva-compra",
+          "compras/ordenes-de-pago"
+        ]
+      },
+      {
+        "group": "Tesorería",
+        "pages": [
+          "tesoreria/apertura-y-cierre",
+          "tesoreria/movimientos-y-gastos",
+          "tesoreria/historial-y-conceptos"
+        ]
+      },
+      {
+        "group": "Impuestos",
+        "pages": [
+          "impuestos/libros-de-iva",
+          "impuestos/monotributo"
+        ]
+      },
+      {
+        "group": "Reportes",
+        "pages": [
+          "reportes/informe-de-ventas",
+          "reportes/existencias"
+        ]
+      },
+      {
+        "group": "Integraciones",
+        "pages": [
+          "integraciones/tienda-nube-y-mercado-libre"
+        ]
+      },
+      {
+        "group": "Ayuda",
+        "pages": [
+          "ayuda/usuario-contador",
+          "ayuda/suscripcion",
+          "ayuda/preguntas-frecuentes"
+        ]
       }
     ]
   },

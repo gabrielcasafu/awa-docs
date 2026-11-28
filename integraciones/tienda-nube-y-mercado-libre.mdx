@@ -1,0 +1,60 @@
+---
+title: "Tienda Nube y Mercado Libre"
+description: "Conectar tu tienda, vincular productos, traer pedidos y mantener un solo stock."
+icon: "store"
+---
+
+En **Sistema → Integraciones** conectás tu Tienda Nube o tu cuenta de Mercado Libre. Los pedidos pagados entran a AWA y el stock del local y de la tienda queda unificado.
+
+<Note>
+  Requiere el módulo **Integraciones**.
+</Note>
+
+<Frame caption="Sistema → Integraciones">
+  <img src="/imagenes/integraciones.png" alt="Pantalla de integraciones con una tienda configurada" />
+</Frame>
+
+## 1. Crear la integración
+
+<Steps>
+  <Step title="Tocá Nueva Integración">
+    Elegí el **Tipo de Plataforma** (**Tiendanube** o **Mercado Libre**) y un **Nombre Identificatorio**, por ejemplo "Mi Tienda Principal".
+  </Step>
+  <Step title="Tocá Configurar y conectá">
+    En la pestaña **Conexión**, tocá **Conectar**. Se abre la tienda o Mercado Libre para que autorices a AWA con tu usuario. Al volver, el estado pasa a conectado.
+  </Step>
+</Steps>
+
+## 2. Vincular los productos
+
+<Steps>
+  <Step title="Usá el mismo código (SKU)">
+    AWA vincula cada producto de la tienda con el de AWA por el **SKU**, también en las variantes. Revisá que los códigos coincidan.
+  </Step>
+  <Step title="Revisá los vínculos">
+    En la pestaña **Sincronización**, en **Productos vinculados**, tocá **Revisar**. AWA te muestra cuáles quedaron vinculados y cuáles no.
+  </Step>
+</Steps>
+
+## 3. Traer los pedidos
+
+En **Pedidos**, tocá **Sincronizar**: trae los pedidos de los últimos 30 días que falten y actualiza pagos y cancelaciones. Después, los pedidos nuevos entran solos y los ves en [Pedidos](/ventas/pedidos).
+
+## 4. Activar el stock unificado
+
+<Warning>
+  Hacelo **después** de revisar los vínculos. Al activarlo, el stock de la tienda pasa a ser el de AWA: se reemplaza el que tenga cargado la tienda en cada producto vinculado.
+</Warning>
+
+<Steps>
+  <Step title="Activá Mantener el stock de la tienda actualizado">
+    En la pestaña **Stock**. AWA te pide confirmar y envía el stock en el próximo minuto.
+  </Step>
+  <Step title="Listo">
+    Desde ahora, cada venta en el local, en la tienda o en Mercado Libre descuenta del mismo stock. Con **Enviar todo** reenviás el stock completo cuando quieras.
+  </Step>
+</Steps>
+
+## Si algo no anda
+
+Tocá **Logs** en la integración para ver el **Historial de Sincronización**: cada acción con su resultado y el detalle. Si el estado dice error, usá **Volver a conectar**.

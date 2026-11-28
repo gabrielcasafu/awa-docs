@@ -1,0 +1,63 @@
+---
+title: "Productos y variantes"
+description: "Cargar productos con talles, colores o los atributos que uses, cada combinación con su stock."
+icon: "shirt"
+---
+
+En **Inventario → Productos** está tu catálogo. Cada producto puede tener **variantes** (por ejemplo talle y color), y cada variante tiene su propio código, costo, precio y stock.
+
+<Frame caption="Inventario → Productos">
+  <img src="/imagenes/productos.png" alt="Listado de productos con código, rubro, precio, stock y estado" />
+</Frame>
+
+## Antes de empezar
+
+Si vas a usar variantes, primero cargá los **atributos** y sus valores (por ejemplo *Talle*: S, M, L, XL). Ver [Rubros, marcas y atributos](/inventario/rubros-marcas-y-atributos).
+
+## Cargar un producto
+
+<Steps>
+  <Step title="Tocá Nuevo producto">
+    Se abre la ficha con **Datos Generales** y **Precios, Impuestos y Stock**.
+  </Step>
+  <Step title="Datos generales">
+    - **Código** (obligatorio) y **Código de barras**. Con **Cargar manual o generar**, AWA puede generar un código de barras correlativo.
+    - **Descripción**, **Concepto** (Producto, Servicio o Producto y Servicio) y **Unidad de Medida**.
+    - **Rubro**, **SubRubro** y **Marca** (opcionales, sirven para ordenar y filtrar).
+  </Step>
+  <Step title="Precios, impuestos y stock">
+    - **Costo** y **Precio Venta**.
+    - **Alícuota IVA**.
+    - **Tipo Bonificación** y **Valor Bonificación**, si el producto tiene un descuento fijo.
+    - **Maneja Stock**: tildalo para que AWA controle las existencias.
+    - **Stock Inicial** y **Stock Mínimo**: por debajo del mínimo el producto aparece como stock crítico.
+  </Step>
+  <Step title="Guardá">
+    Los campos con * son obligatorios.
+  </Step>
+</Steps>
+
+## Productos con variantes
+
+<Steps>
+  <Step title="Tildá Maneja Variantes">
+    Aparece **Atributos Aplicables a la Variante**. Marcá los que usa el producto (por ejemplo Talle y Color).
+  </Step>
+  <Step title="Generá las combinaciones">
+    Tocá **Generar Combinaciones**: AWA crea una variante por cada combinación (S/Azul, S/Rojo, M/Azul…). También podés **Agregar** variantes de a una.
+  </Step>
+  <Step title="Completá cada variante">
+    Cada variante tiene su **Código Interno**, **Código Barras**, **Costo**, **Precio Venta**, **Stock Inicial**, **Stock Mínimo** y si está **Activo**.
+  </Step>
+  <Step title="Guardá el producto">
+    En el listado, los productos con variantes muestran el precio **Desde** (el más bajo) y la suma del stock.
+  </Step>
+</Steps>
+
+<Tip>
+  Las variantes no son solo talle y color: podés usar número, medida, capacidad, envase o lo que necesite tu negocio.
+</Tip>
+
+## Buscar y filtrar
+
+Filtrá por **Código**, **Descripción**, **Rubro**, **Subrubro** o **Estado**, o tildá **Solo stock crítico** para ver lo que hay que reponer. El listado se puede exportar.

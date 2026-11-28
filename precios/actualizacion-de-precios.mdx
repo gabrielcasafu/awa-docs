@@ -1,0 +1,53 @@
+---
+title: "Actualización de precios"
+description: "Subir o bajar precios por porcentaje o monto, o importando la lista del proveedor."
+icon: "trending-up"
+---
+
+En **Precios → Actualización de precios** cambiás muchos precios de una vez. Hay dos formas: **Por porcentaje o monto** e **Importar lista**.
+
+<Frame caption="Precios → Actualización de precios">
+  <img src="/imagenes/actualizar-precios.png" alt="Pantalla de actualización de precios" />
+</Frame>
+
+## Por porcentaje o monto
+
+<Steps>
+  <Step title="Agregá los productos">
+    Podés combinar las dos formas:
+    - **Por rubro / subrubro**: elegí **Rubro**, **Subrubro** y **Estado** (Todos, Activos o Inactivos) y agregalos todos.
+    - **Productos sueltos**: buscalos por código, código de barras o descripción y tocá **Agregar**.
+
+    Los productos con variantes actualizan todas sus variantes.
+  </Step>
+  <Step title="Elegí el método">
+    En **Seleccione el método de actualización**, elegí porcentaje o monto y escribí el valor. Usá **valores negativos** para bajar precios.
+  </Step>
+  <Step title="Revisá la vista previa">
+    Para cada producto ves **Costo Actual**, **Costo Nuevo**, **Precio Actual**, **Precio Nuevo** y la **Variación %**.
+  </Step>
+  <Step title="Confirmá">
+    Tildá **Confirmo actualización masiva** y aplicá. AWA te avisa **Actualización completada con éxito**.
+  </Step>
+</Steps>
+
+## Importar la lista del proveedor
+
+<Steps>
+  <Step title="Prepará el archivo">
+    Tocá **Descargar plantilla**. Tiene las columnas **codigo** (obligatoria: el código interno o el código de barras del producto o de cada variante), **precio** y, opcional, **descripcion**.
+  </Step>
+  <Step title="Elegí qué precio trae">
+    Indicá si el precio de la lista es el costo o el precio de venta.
+  </Step>
+  <Step title="Subí el archivo">
+    AWA busca cada código y te muestra el **Costo actual**, **Costo nuevo**, **Venta actual**, **Venta nueva** y la **Variación**. Los códigos que no encuentra aparecen en **No encontrados** y los dudosos en **Para revisar (no se actualizan)**.
+  </Step>
+  <Step title="Confirmá">
+    Tildá **Confirmo que quiero actualizar los precios** y aplicá.
+  </Step>
+</Steps>
+
+<Warning>
+  La actualización masiva no se puede deshacer. Revisá bien la vista previa antes de confirmar.
+</Warning>
