@@ -12,7 +12,10 @@
     "dark": "/logo/awa-oscuro.svg",
     "href": "https://awasoftware.com.ar"
   },
-  "favicon": "/favicon.svg",
+  "favicon": {
+    "light": "/images/Mesadetrabajo2AWA.png",
+    "dark": "/favicon.svg"
+  },
   "appearance": {
     "default": "light"
   },
